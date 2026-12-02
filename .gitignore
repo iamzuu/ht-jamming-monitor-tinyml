@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+dataset/
+dataset_sintetis/
+hasil/
+hasil_cek/
+*.keras
+.vscode/
